@@ -172,3 +172,26 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+.breadcrumb {
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    padding: 15px 20px;
+    margin: 0;
+    font-size: 14px;
+}
+
+.breadcrumb li + li::before {
+    content: "/";
+    margin-right: 10px;
+    color: #888;
+}
+
+.breadcrumb a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
